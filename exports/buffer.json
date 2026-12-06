@@ -1,0 +1,6 @@
+{
+  "multiplier": 1.62,
+  "source": "calibrated on the validation slice for 95% coverage",
+  "target_coverage": 0.95,
+  "test_coverage": 0.894
+}

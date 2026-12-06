@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City-Wide Bicycle Demand Forecasting &amp; Capacity Allocation</title>
+  <link rel="preload" href="fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/chart.umd.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <header class="masthead" id="masthead" hidden>
+    <div class="masthead-inner">
+      <a class="brand" href="#/">City-Wide Bicycle Demand Forecasting &amp; Capacity Allocation</a>
+      <nav class="tabs" id="nav" aria-label="Main"></nav>
+      <div class="who" id="who"></div>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="colophon" id="colophon" hidden>
+    <span>Weather data by <a href="https://open-meteo.com/" rel="noopener">Open-Meteo.com</a> (CC BY 4.0)</span>
+    <span>Holidays from <a href="https://date.nager.at/" rel="noopener">Nager.Date</a></span>
+    <span>Demand history: UCI Bike Sharing, Washington DC, 2011–2012</span>
+    <span id="service-status" aria-live="polite"></span>
+  </footer>
+
+  <dialog id="confirm" aria-labelledby="confirm-text">
+    <button class="icon-btn dialog-x" type="button" aria-label="Close" data-close>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg>
+    </button>
+    <p id="confirm-text"></p>
+    <div class="row">
+      <button class="btn" type="button" id="confirm-ok">Confirm</button>
+      <button class="btn ghost" type="button" id="confirm-cancel" hidden></button>
+    </div>
+  </dialog>
+</body>
+</html>
